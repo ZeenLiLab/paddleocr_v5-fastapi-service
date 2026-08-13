@@ -1,0 +1,16 @@
+# python cache
+__pycache__/
+*.pyc
+
+# test images
+*.jpg
+*.png
+
+# output
+output.txt
+
+# model
+models/
+
+# log
+*.log
